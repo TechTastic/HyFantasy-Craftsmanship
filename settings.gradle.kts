@@ -21,8 +21,8 @@ hytale {
     }
 
     manifest {
-        Group = "HytaleModding"
-        Name = "ExamplePlugin"
-        Main = "dev.hytalemodding.ExamplePlugin"
+        Group = "HyFantasy"
+        Name = "Craftmanship"
+        Main = "io.github.techtastic.hyfantasy.Craftsmanship"
     }
 }
